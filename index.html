@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lojinhaOn — Compras online</title>
+  <meta name="description" content="lojinhaOn — marketplace de vendas gerais, similar à Amazon e Mercado Livre. Produtos variados, entrega rápida e sistema seguro de pagamento.">
+  <style>
+    :root{--bg:#f6f7fb;--card:#ffffff;--accent:#0b72ff;--muted:#6b7280}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:var(--bg);color:#0f1724}
+    header{background:linear-gradient(90deg,#0b72ff 0%,#5fc3ff 100%);color:#fff;padding:28px 16px;text-align:center}
+    .container{max-width:1100px;margin:28px auto;padding:0 16px}
+    h1{margin:0;font-size:28px;letter-spacing:-0.5px}
+    p.lead{margin:10px 0 0;opacity:0.95}
+
+    /* Hero */
+    .hero{background:var(--card);border-radius:14px;padding:28px;display:flex;flex-direction:column;align-items:center;gap:18px;box-shadow:0 6px 18px rgba(13, 24, 40, 0.06)}
+    .hero img{max-width:420px;width:90%;height:auto;border-radius:10px;display:block}
+    .hero .desc{max-width:820px;text-align:center;color:var(--muted)}
+
+    /* Posts */
+    .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(13,24,40,0.04);display:flex;flex-direction:column;gap:12px}
+    .card img{width:100%;height:160px;object-fit:contain;border-radius:8px}
+    .card h3{margin:0;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+    .price{font-weight:700;color:#0b72ff}
+    .btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px;padding:24px 0}
+
+    @media (max-width:900px){.posts{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){.posts{grid-template-columns:1fr}.hero img{max-width:100%}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>lojinhaOn</h1>
+      <p class="lead">Marketplace de vendas gerais — encontre de eletrônicos a roupa e produtos para casa com segurança e facilidade.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIOk-8R2PV_sAy7XvvwbCyUYR1l9XmFI-RHg&sg" alt="Imagem central representando um marketplace">
+      <div class="desc">
+        <p><strong>Sobre a lojinhaOn</strong><br>Somos um marketplace que conecta vendedores e compradores de todo o Brasil. Oferecemos uma plataforma simples e segura para anunciar, buscar e comprar produtos de diversas categorias — desde eletrônicos, moda, casa e jardim até itens colecionáveis. Priorizamos entrega ágil, suporte ao cliente e opções flexíveis de pagamento.</p>
+      </div>
+    </section>
+
+    <section class="posts" aria-label="Publicações">
+      <article class="card">
+        <img src="https://i.pinimg.com/originals/fb/3f/1c/fb3f1cf6abc8bea7a41d7194f2d9bfab.jpg" alt="Smartphone à venda">
+        <h3>Smartphone Ultra X</h3>
+        <p>Smartphone com câmera tripla, 128GB de armazenamento e bateria de longa duração. Ideal para fotos e trabalho.</p>
+        <div class="meta">
+          <span class="price">R$ 1.899,00</span>
+          <a class="btn" href="#">Ver produto</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://image.made-in-china.com/2f0j00InAckvFdDBqJ/14-Inch-Win-11-Brand-New-Notebook-8GB-RAM-256GB-SSD-1920X1280-HD-Screen-Laptop-Computer-Not-Refurbished-Laptops.jpg" alt="Notebook à venda">
+        <h3>Notebook Pro 15</h3>
+        <p>Notebook leve e potente com tela de 15 polegadas, ideal para trabalho, estudo e entretenimento.</p>
+        <div class="meta">
+          <span class="price">R$ 3.499,00</span>
+          <a class="btn" href="#">Ver produto</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-max-2.jpg" alt="Mixer de cozinha à venda">
+        <h3>Apple Iphone 16 pro max 2</h3>
+        <p>Apresenta várias velocidades, copo de alta resistência e acessórios para bater, triturar e misturar.</p>
+        <div class="meta">
+          <span class="price">R$ 249,00</span>
+          <a class="btn" href="#">Ver produto</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>&copy; <strong>lojinhaOn</strong> — Marketplace. Todos os direitos reservados.</p>
+    </footer>
+  </main>
+</body>
+</html>
